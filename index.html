@@ -23,7 +23,7 @@ const SITE_SETTINGS = {
   'telegramEnabled': 1,
   'telegramNickname': 'Ssss777_s',
   'yandexMetrikaId': '112549441',
-  'psychicImageURL': 'https://raw.githubusercontent.com/antomimpuls/magritm.ru/main/Screenshot_8.png',
+  'psychicImageURL': 'https://magritm.ru/photo-34b42f6c675c4399a48ec707135fad42.jpg',
   'workingHours': 'ежедневно 08:00-22:00',
   'responseTime': '5 минут',
   'metrikaMessengerVisible': false,
@@ -511,6 +511,11 @@ footer{background:#0e0806;padding:40px 0;text-align:center;border-top:1px solid 
 .company-info p{margin-bottom:10px;color:#efedfc}
 @media(max-width:768px){.modal-content{margin:20px;padding:30px 20px}.modal-content h1{font-size:2rem}.modal-content h2{font-size:1.5rem}}
 </style>
+
+<style id="studio-photo-fit">
+.studio-photo-backdrop{position:absolute;inset:7px;border-radius:50%;overflow:hidden;z-index:1;background:center/cover no-repeat url("https://magritm.ru/photo-34b42f6c675c4399a48ec707135fad42.jpg");filter:blur(8px);opacity:.85;pointer-events:none}
+.hero-img #psychicImage{box-sizing:border-box!important;object-fit:contain!important;object-position:center!important;padding:12%!important;background:transparent!important}
+</style>
 </head>
 <body>
 
@@ -540,7 +545,7 @@ footer{background:#0e0806;padding:40px 0;text-align:center;border-top:1px solid 
         </div>
         <div>
         <div class="hero-img">
-        <img id="psychicImage" src="https://raw.githubusercontent.com/antomimpuls/gadalka-ministr.ru/main/VTF8Z36HIcK_RaUBi9dugVJHIYK-zeXdIOrO2G65QodR1e1A6X6ixziF7KGYuxG_nbLckbModsi0qo9DFraD1l8U.jpg" alt="Портрет: гадалка">
+        <span class="studio-photo-backdrop" aria-hidden="true"></span><img id="psychicImage" src="https://magritm.ru/photo-34b42f6c675c4399a48ec707135fad42.jpg" alt="Портрет: гадалка">
         <div class="magic-particles">
         <div class="particle"></div>
         <div class="particle"></div>
